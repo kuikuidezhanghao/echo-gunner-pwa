@@ -1,0 +1,20 @@
+{
+  "name": "回声枪手",
+  "short_name": "回声枪手",
+  "description": "穿越浮空遗迹，切换时间层、跳跃射击并击败裂隙巨像。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d1d",
+  "theme_color": "#090d1d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
